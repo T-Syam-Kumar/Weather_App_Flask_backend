@@ -25,7 +25,6 @@ Users can search for any city and get real-time weather information.
 - **Server:** Gunicorn
 - **Deployment:** Render
 - **Environment Management:** python-dotenv
-
 ---
 
 ##  Project Structure
